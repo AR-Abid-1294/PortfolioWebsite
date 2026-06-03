@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md Abidur Rahman | BUET CSE-25</title>
+    <!-- Prevent FOUC and enforce dark mode -->
+    <meta name="color-scheme" content="dark">
+    <script>
+      document.documentElement.classList.add('dark');
+    </script>
+    <script type="module" crossorigin src="./assets/main-CNHJpf_A.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/main-C7dW-D09.css">
+  </head>
+  <body class="bg-dark-bg text-slate-300 font-sans antialiased overflow-x-hidden relative">
+    
+    <!-- Background Elements -->
+    <div class="fixed inset-0 z-0 bg-dark-bg bg-grid-pattern bg-radial-gradient pointer-events-none"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-dark-bg/60 border-b border-slate-900">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+          <!-- Logo / Prompt -->
+          <div class="flex items-center">
+            <a href="/index.html" class="font-mono text-sm font-bold text-emerald-400 flex items-center gap-2">
+              <span class="inline-block w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span>
+              abidur@buet:~$ <span class="text-slate-300 animate-cursor-blink border-r-2 border-slate-300 pl-0.5"></span>
+            </a>
+          </div>
+          <!-- Menu Links -->
+          <div class="flex items-center gap-3 sm:gap-6 font-mono text-[10px] sm:text-xs">
+            <a href="/index.html" class="text-emerald-400 font-bold transition-colors">Home</a>
+            <a href="/about.html" class="text-slate-400 hover:text-emerald-400 transition-colors">About</a>
+            <a href="/skills.html" class="text-slate-400 hover:text-emerald-400 transition-colors">Skills</a>
+            <a href="/projects.html" class="text-slate-400 hover:text-emerald-400 transition-colors">Projects</a>
+            <a href="/contact.html" class="text-slate-400 hover:text-emerald-400 transition-colors">Contact</a>
+          </div>
+          <!-- Status indicator -->
+          <div class="hidden sm:flex items-center gap-2 text-xs font-mono bg-slate-950/80 px-3 py-1.5 rounded-full border border-slate-800">
+            <span class="text-slate-500">SYS_PING:</span>
+            <span id="ping-indicator" class="text-emerald-400">14ms</span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16 space-y-32">
+      
+      <!-- Home Section -->
+      <section id="home" class="min-h-[85vh] flex flex-col justify-center items-center py-12">
+        <div class="w-full text-center space-y-6 max-w-3xl">
+          <!-- Profile image at the very top -->
+          <div class="flex justify-center mb-2">
+            <div class="relative group">
+              <!-- Glow outline -->
+              <div class="absolute -inset-1.5 rounded-full bg-emerald-500/20 blur group-hover:bg-emerald-500/40 transition-all duration-300"></div>
+              <img src="./assets/profile-BH4CQDNj.jpg" alt="Md Abidur Rahman" class="relative rounded-full w-32 h-32 sm:w-40 sm:h-40 object-cover border-2 border-emerald-500 shadow-2xl">
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 font-mono text-xs mb-2">
+            <span>[SYS_INIT] Loading environment</span>
+          </div>
+          
+          <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white font-sans leading-tight">
+            Md Abidur Rahman
+          </h1>
+          
+          <p class="text-lg sm:text-xl text-slate-400 font-mono">
+            Pursuing Undergraduation in <span class="text-emerald-400">CSE</span> at <span class="text-blue-400 font-semibold">BUET</span> (BUET CSE-25)
+          </p>
+
+          <!-- Metrics / Admission Credentials Banner -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 max-w-2xl mx-auto pt-4 font-mono text-xs">
+            <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80 hover:border-emerald-500/30 transition-colors group">
+              <span class="block text-slate-500 text-[10px] uppercase">BUET Merit</span>
+              <span class="text-sm font-bold text-emerald-400 group-hover:glow-text-green transition-all">44th</span>
+            </div>
+            <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80 hover:border-emerald-500/30 transition-colors group">
+              <span class="block text-slate-500 text-[10px] uppercase">KUET Merit</span>
+              <span class="text-sm font-bold text-emerald-400 group-hover:glow-text-green transition-all">10th</span>
+            </div>
+            <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80 hover:border-emerald-500/30 transition-colors group">
+              <span class="block text-slate-500 text-[10px] uppercase">RUET Merit</span>
+              <span class="text-sm font-bold text-emerald-400 group-hover:glow-text-green transition-all">7th</span>
+            </div>
+            <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80 hover:border-emerald-500/30 transition-colors group">
+              <span class="block text-slate-500 text-[10px] uppercase">SUST Merit</span>
+              <span class="text-sm font-bold text-emerald-400 group-hover:glow-text-green transition-all">9th</span>
+            </div>
+            <div class="bg-slate-950/60 p-2.5 rounded-lg border border-slate-800/80 hover:border-emerald-500/30 transition-colors group col-span-2 sm:col-span-1">
+              <span class="block text-slate-500 text-[10px] uppercase">DU Merit</span>
+              <span class="text-sm font-bold text-emerald-400 group-hover:glow-text-green transition-all">128th</span>
+            </div>
+        </div>
+
+        <!-- Terminal Widget -->
+        <div class="w-full max-w-4xl mt-12 bg-terminal-bg rounded-xl border border-slate-800 overflow-hidden shadow-2xl glow-green/5 relative scanline">
+          <!-- Terminal Title Bar -->
+          <div class="bg-slate-950 px-4 py-3 flex items-center justify-between border-b border-slate-900/60">
+            <div class="flex items-center gap-1.5">
+              <div class="w-3 h-3 rounded-full bg-red-500/70 border border-red-600/30"></div>
+              <div class="w-3 h-3 rounded-full bg-yellow-500/70 border border-yellow-600/30"></div>
+              <div class="w-3 h-3 rounded-full bg-emerald-500/70 border border-emerald-600/30"></div>
+            </div>
+            <span class="font-mono text-xs text-slate-500 select-none">guest@abidur-rahman: ~</span>
+            <span class="font-mono text-[10px] text-slate-600 border border-slate-800 px-2 py-0.5 rounded">bash</span>
+          </div>
+
+          <!-- Terminal Content Area -->
+          <div id="terminal-screen" class="p-6 font-mono text-sm leading-relaxed text-emerald-400 min-h-[350px] max-h-[450px] overflow-y-auto bg-slate-950/80 backdrop-blur-md">
+            <!-- Terminal Output History -->
+            <div id="terminal-history" class="space-y-4">
+              <!-- Dynamically populated on load -->
+            </div>
+
+            <!-- Terminal Active Input Line -->
+            <div class="flex items-center gap-2 mt-4">
+              <span class="text-blue-400 shrink-0">guest@abidur-rahman:~$</span>
+              <input type="text" id="terminal-input" class="bg-transparent text-emerald-400 outline-none border-none p-0 flex-grow font-mono caret-transparent focus:ring-0 focus:outline-none" autofocus autocomplete="off" spellcheck="false" placeholder="">
+              <span id="terminal-cursor" class="inline-block w-2 h-4 bg-emerald-500 animate-cursor-blink select-none"></span>
+            </div>
+          </div>
+          
+          <!-- Terminal Footer Suggestions -->
+          <div class="bg-slate-950 px-4 py-2 border-t border-slate-900/60 text-[11px] text-slate-500 font-mono flex flex-wrap gap-x-4 gap-y-1">
+            <span class="text-slate-600 font-semibold uppercase">Helpful Commands:</span>
+            <button onclick="executeTerminalCommand('help')" class="hover:text-emerald-400 transition-colors">help</button>
+            <button onclick="executeTerminalCommand('neofetch')" class="hover:text-emerald-400 transition-colors">neofetch</button>
+            <button onclick="executeTerminalCommand('credentials')" class="hover:text-emerald-400 transition-colors">credentials</button>
+            <button onclick="executeTerminalCommand('skills')" class="hover:text-emerald-400 transition-colors">skills</button>
+            <button onclick="executeTerminalCommand('clear')" class="hover:text-emerald-400 transition-colors">clear</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Preview -->
+      <section id="about" class="reveal-on-scroll css-scroll-reveal space-y-8 scroll-mt-24">
+        <div class="flex items-center gap-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">About Me</h2>
+          <div class="flex-grow h-px bg-slate-800"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto bg-panel-bg rounded-xl border border-slate-800 p-6 sm:p-8 backdrop-blur-md space-y-6">
+          <p class="text-slate-300 leading-relaxed text-base">
+            Hello! I'm <strong class="text-white font-semibold">Md Abidur Rahman</strong>, currently pursuing my undergraduate degree in Computer Science and Engineering (CSE) at Bangladesh University of Engineering and Technology (<strong class="text-white font-semibold">BUET</strong>), the country's leading engineering institution.
+          </p>
+          <p class="text-slate-300 leading-relaxed text-base">
+            My engineering journey is driven by a profound interest in algorithm design, structured programming, and problem-solving. Having achieved highly competitive academic rankings, I focus on building a strong core in computer systems and applications.
+          </p>
+          
+          <div class="pt-2 font-mono text-xs">
+            <a href="/about.html" class="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors group">
+              cat about_me.md | head -n 25
+              <span class="transform group-hover:translate-x-1.5 transition-transform duration-200">--&gt;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Preview -->
+      <section id="skills" class="reveal-on-scroll css-scroll-reveal space-y-8 scroll-mt-24">
+        <div class="flex items-center gap-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Skills Overview</h2>
+          <div class="flex-grow h-px bg-slate-800"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Programming Languages Preview -->
+          <div class="bg-panel-bg rounded-xl border border-slate-800 overflow-hidden shadow-lg backdrop-blur-md flex flex-col p-6 space-y-4">
+            <div class="font-mono text-xs text-emerald-400 uppercase tracking-wider font-semibold flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Programming
+            </div>
+            <p class="text-slate-400 text-sm">
+              Primary tools for problem solving and computational mathematics, focused on robust structural layout.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">C / C++</span>
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">Python</span>
+            </div>
+          </div>
+
+          <!-- Web Stack Preview -->
+          <div class="bg-panel-bg rounded-xl border border-slate-800 overflow-hidden shadow-lg backdrop-blur-md flex flex-col p-6 space-y-4">
+            <div class="font-mono text-xs text-blue-400 uppercase tracking-wider font-semibold flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Web Technologies
+            </div>
+            <p class="text-slate-400 text-sm">
+              Structuring highly visual, responsive layouts using HTML5, modern vanilla JS, and Tailwind CSS.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">HTML5 & CSS3</span>
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">Tailwind CSS v4</span>
+            </div>
+          </div>
+
+          <!-- Dev Env Preview -->
+          <div class="bg-panel-bg rounded-xl border border-slate-800 overflow-hidden shadow-lg backdrop-blur-md flex flex-col p-6 space-y-4">
+            <div class="font-mono text-xs text-purple-400 uppercase tracking-wider font-semibold flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> Environment
+            </div>
+            <p class="text-slate-400 text-sm">
+              System infrastructure interfaces, version control, automation scripts, and custom IDE config packages.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-2">
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">Linux Bash</span>
+              <span class="px-2 py-1 rounded bg-slate-900/80 border border-slate-800 text-slate-300 font-mono text-xs">Git & GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center pt-2">
+          <a href="/skills.html" class="inline-flex items-center gap-2 font-mono text-xs text-emerald-400 hover:text-emerald-300 transition-colors group">
+            sh list_all_skills.sh
+            <span class="transform group-hover:translate-x-1.5 transition-transform duration-200">--&gt;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Projects Preview -->
+      <section id="projects" class="reveal-on-scroll css-scroll-reveal space-y-8 scroll-mt-24">
+        <div class="flex items-center gap-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Featured Projects</h2>
+          <div class="flex-grow h-px bg-slate-800"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Featured Project 1 -->
+          <div class="bg-panel-bg rounded-xl border border-slate-800 overflow-hidden shadow-lg backdrop-blur-md flex flex-col group hover:border-slate-700 transition-all duration-300">
+            <div class="bg-slate-950 px-4 py-2 border-b border-slate-800/80 flex items-center justify-between">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+              </div>
+              <span class="font-mono text-[10px] text-slate-500">c++ / competitive-programming</span>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-lg font-semibold text-white font-mono group-hover:text-emerald-400 transition-colors">cp-template-library</h3>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                A comprehensive template and algorithm repository written in C++ for optimization and fast execution in competitive programming platforms. Features customized segment trees, graphs, and number theory wrappers.
+              </p>
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] pt-2">
+                <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800">C++17</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800">Algorithms</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Featured Project 2 -->
+          <div class="bg-panel-bg rounded-xl border border-slate-800 overflow-hidden shadow-lg backdrop-blur-md flex flex-col group hover:border-slate-700 transition-all duration-300">
+            <div class="bg-slate-950 px-4 py-2 border-b border-slate-800/80 flex items-center justify-between">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-slate-800"></span>
+              </div>
+              <span class="font-mono text-[10px] text-slate-500">python / hardware</span>
+            </div>
+            <div class="p-6 space-y-4">
+              <h3 class="text-lg font-semibold text-white font-mono group-hover:text-emerald-400 transition-colors">lfr-robot-controller</h3>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                Controller scripts and micro-controller integration setups designed for autonomous Line Follower Robots (LFR). Implemented PID feedback loops to ensure highly precise trajectory tracking.
+              </p>
+              <div class="flex flex-wrap gap-1.5 font-mono text-[10px] pt-2">
+                <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800">Python</span>
+                <span class="px-2 py-0.5 rounded bg-slate-900 text-slate-400 border border-slate-800">PID Tuning</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center pt-2">
+          <a href="/projects.html" class="inline-flex items-center gap-2 font-mono text-xs text-emerald-400 hover:text-emerald-300 transition-colors group">
+            ls -al ./repositories/
+            <span class="transform group-hover:translate-x-1.5 transition-transform duration-200">--&gt;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Preview -->
+      <section id="contact" class="reveal-on-scroll css-scroll-reveal space-y-8 scroll-mt-24">
+        <div class="flex items-center gap-4">
+          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Contact</h2>
+          <div class="flex-grow h-px bg-slate-800"></div>
+        </div>
+
+        <div class="bg-panel-bg rounded-xl border border-slate-800 p-8 backdrop-blur-md text-center max-w-2xl mx-auto space-y-6">
+          <p class="text-slate-300 leading-relaxed text-base">
+            Want to collaborate, discuss competitive programming structures, or just chat about developer environments? Get in touch!
+          </p>
+          <div class="flex flex-wrap justify-center gap-4 pt-2 font-mono text-xs">
+            <a href="mailto:abeed.pranto@gmail.com" class="px-4 py-2.5 rounded bg-slate-950 border border-slate-800 hover:border-emerald-500/40 text-emerald-400 transition-colors flex items-center gap-2">
+              Email: abeed.pranto@gmail.com
+            </a>
+            <a href="/contact.html" class="px-4 py-2.5 rounded bg-emerald-500/10 border border-emerald-500/20 hover:bg-emerald-500 hover:text-slate-950 transition-all text-emerald-400 font-bold">
+              ./send_message.sh
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-slate-900 py-8 bg-slate-950/40 backdrop-blur-sm">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-500">
+        <p>© 2026 Md Abidur Rahman. All rights reserved.</p>
+        <p>Built with Vite + Tailwind CSS v4 + Vanilla JS</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
